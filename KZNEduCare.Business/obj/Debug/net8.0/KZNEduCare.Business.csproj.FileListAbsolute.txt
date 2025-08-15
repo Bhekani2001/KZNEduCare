@@ -1,0 +1,11 @@
+C:\Project\KZNEduCare\KZNEduCare.Business\bin\Debug\net8.0\KZNEduCare.Business.deps.json
+C:\Project\KZNEduCare\KZNEduCare.Business\bin\Debug\net8.0\KZNEduCare.Business.dll
+C:\Project\KZNEduCare\KZNEduCare.Business\bin\Debug\net8.0\KZNEduCare.Business.pdb
+C:\Project\KZNEduCare\KZNEduCare.Business\obj\Debug\net8.0\KZNEduCare.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Project\KZNEduCare\KZNEduCare.Business\obj\Debug\net8.0\KZNEduCare.Business.AssemblyInfoInputs.cache
+C:\Project\KZNEduCare\KZNEduCare.Business\obj\Debug\net8.0\KZNEduCare.Business.AssemblyInfo.cs
+C:\Project\KZNEduCare\KZNEduCare.Business\obj\Debug\net8.0\KZNEduCare.Business.csproj.CoreCompileInputs.cache
+C:\Project\KZNEduCare\KZNEduCare.Business\obj\Debug\net8.0\KZNEduCare.Business.dll
+C:\Project\KZNEduCare\KZNEduCare.Business\obj\Debug\net8.0\refint\KZNEduCare.Business.dll
+C:\Project\KZNEduCare\KZNEduCare.Business\obj\Debug\net8.0\KZNEduCare.Business.pdb
+C:\Project\KZNEduCare\KZNEduCare.Business\obj\Debug\net8.0\ref\KZNEduCare.Business.dll

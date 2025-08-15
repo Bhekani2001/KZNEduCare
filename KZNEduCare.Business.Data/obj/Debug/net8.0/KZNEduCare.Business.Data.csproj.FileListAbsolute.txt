@@ -1,0 +1,17 @@
+C:\Project\KZNEduCare\KZNEduCare.Business.Data\bin\Debug\net8.0\KZNEduCare.Business.Data.deps.json
+C:\Project\KZNEduCare\KZNEduCare.Business.Data\bin\Debug\net8.0\KZNEduCare.Business.Data.runtimeconfig.json
+C:\Project\KZNEduCare\KZNEduCare.Business.Data\bin\Debug\net8.0\KZNEduCare.Business.Data.dll
+C:\Project\KZNEduCare\KZNEduCare.Business.Data\bin\Debug\net8.0\KZNEduCare.Business.Data.pdb
+C:\Project\KZNEduCare\KZNEduCare.Business.Data\bin\Debug\net8.0\KZNEduCare.Business.dll
+C:\Project\KZNEduCare\KZNEduCare.Business.Data\bin\Debug\net8.0\KZNEduCare.Business.pdb
+C:\Project\KZNEduCare\KZNEduCare.Business.Data\obj\Debug\net8.0\KZNEduCare.Business.Data.csproj.AssemblyReference.cache
+C:\Project\KZNEduCare\KZNEduCare.Business.Data\obj\Debug\net8.0\KZNEduCare.Business.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Project\KZNEduCare\KZNEduCare.Business.Data\obj\Debug\net8.0\KZNEduCare.Business.Data.AssemblyInfoInputs.cache
+C:\Project\KZNEduCare\KZNEduCare.Business.Data\obj\Debug\net8.0\KZNEduCare.Business.Data.AssemblyInfo.cs
+C:\Project\KZNEduCare\KZNEduCare.Business.Data\obj\Debug\net8.0\KZNEduCare.Business.Data.csproj.CoreCompileInputs.cache
+C:\Project\KZNEduCare\KZNEduCare.Business.Data\obj\Debug\net8.0\KZNEduCa.A7AF36F7.Up2Date
+C:\Project\KZNEduCare\KZNEduCare.Business.Data\obj\Debug\net8.0\KZNEduCare.Business.Data.dll
+C:\Project\KZNEduCare\KZNEduCare.Business.Data\obj\Debug\net8.0\refint\KZNEduCare.Business.Data.dll
+C:\Project\KZNEduCare\KZNEduCare.Business.Data\obj\Debug\net8.0\KZNEduCare.Business.Data.pdb
+C:\Project\KZNEduCare\KZNEduCare.Business.Data\obj\Debug\net8.0\KZNEduCare.Business.Data.genruntimeconfig.cache
+C:\Project\KZNEduCare\KZNEduCare.Business.Data\obj\Debug\net8.0\ref\KZNEduCare.Business.Data.dll
